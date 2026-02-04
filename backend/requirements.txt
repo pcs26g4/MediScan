@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlmodel
+pillow
+google-genai
+python-dotenv
+requests
+python-multipart
+pymupdf
+psycopg2-binary
+slowapi
+python-jose[cryptography]
+passlib[bcrypt]
